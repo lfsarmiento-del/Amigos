@@ -1,0 +1,30 @@
+### Obtener todos
+GET http://127.0.0.1:8000/amigos
+
+### Crear amigo
+POST http://127.0.0.1:8000/amigo
+Content-Type: application/json
+
+{
+  "nombre": "Luis",
+  "apodo": "Lucho",
+  "telefono": "123456",
+  "email": "luis@test.com"
+}
+
+### Obtener uno
+GET http://127.0.0.1:8000/amigo/1
+
+### Actualizar
+PUT http://127.0.0.1:8000/amigo/1
+Content-Type: application/json
+
+{
+  "nombre": "Luis actualizado",
+  "apodo": "Luchito",
+  "telefono": "999999",
+  "email": "nuevo@test.com"
+}
+
+### Eliminar
+DELETE http://127.0.0.1:8000/amigo/1
